@@ -1,0 +1,152 @@
+{
+  "title": "Ekonomi 4: Hållbar ekonomi",
+  "subject": "Samhällskunskap",
+  "description": "Hållbar utveckling, cirkulär ekonomi och ekonomiska klyftor",
+  "generated": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vad menas med hållbar utveckling?",
+      "options": [
+        "Att ekonomin ska växa så snabbt som möjligt, även om naturresurserna tar slut",
+        "Att priser, löner och skatter ska hållas helt oförändrade i många år framåt",
+        "Att människor kan leva bra idag utan att förstöra möjligheterna för framtiden",
+        "Att varje land ska klara sig självt och sluta handla med andra länder"
+      ],
+      "correct": 2,
+      "explanation": "Den har tre delar: social, ekonomisk och miljömässig hållbarhet."
+    },
+    {
+      "id": 2,
+      "question": "Vilket exempel hör främst till social hållbarhet?",
+      "options": [
+        "Utsläppen av koldioxid från industrin och transporterna minskar kraftigt",
+        "Människor får sina behov av hälsa, trygghet och demokrati tillgodosedda",
+        "Råvaror från uttjänta produkter återvinns och används i ny produktion",
+        "Företagen använder sina maskiner effektivare och slösar mindre pengar"
+      ],
+      "correct": 1,
+      "explanation": "Social hållbarhet handlar om människors liv och rättigheter."
+    },
+    {
+      "id": 3,
+      "question": "Vad handlar ekonomisk hållbarhet om enligt materialet?",
+      "options": [
+        "Att inte slösa med ekonomiska resurser och att fördela dem rättvist",
+        "Att alla företag alltid ska gå med största möjliga vinst varje år",
+        "Att staten ska sluta ta in skatt så att pengarna stannar hos hushållen",
+        "Att utsläppen ska minska, oavsett vad det kostar och vem som betalar"
+      ],
+      "correct": 0,
+      "explanation": "Fördelningen är en omdiskuterad politisk fråga."
+    },
+    {
+      "id": 4,
+      "question": "Vad går cirkulär ekonomi ut på?",
+      "options": [
+        "Att pengarna ska byta ägare så ofta som möjligt för att öka tillväxten",
+        "Att gamla varor slängs snabbt så att fler nya kan produceras",
+        "Att staten bestämmer vad som produceras och vad det ska kosta",
+        "Att saker används länge, lagas, återanvänds och återvinns"
+      ],
+      "correct": 3,
+      "explanation": "Motsatsen är slit och släng."
+    },
+    {
+      "id": 5,
+      "question": "Vad innebär grön skatteväxling?",
+      "options": [
+        "Lägre skatt på miljöfarligt och högre skatt på arbete",
+        "Att alla skatter tas bort för företag",
+        "Att skatten bara betalas av jordbrukare",
+        "Högre skatt på miljöfarligt och lägre skatt på arbete"
+      ],
+      "correct": 3,
+      "explanation": "Det ska löna sig att välja det miljövänliga."
+    },
+    {
+      "id": 6,
+      "question": "Staten subventionerar solpaneler. Vad är syftet?",
+      "options": [
+        "Att göra solpaneler dyrare så att färre köper dem",
+        "Att höja styrräntan",
+        "Att göra det billigare att välja miljövänlig energi",
+        "Att minska företagens produktion av solpaneler"
+      ],
+      "correct": 2,
+      "explanation": "Subvention = ekonomiskt stöd. Det kan även öka efterfrågan och ge företag tillväxt."
+    },
+    {
+      "id": 7,
+      "question": "Staten inför hårdare miljökrav på företag. Vilken beskrivning visar flera sidor?",
+      "options": [
+        "Alla företag tjänar genast mer pengar, eftersom rena fabriker alltid är billigare att driva",
+        "Det kan kräva dyra investeringar men också ge nya produkter, jobb och mindre utsläpp",
+        "Hushållen påverkas aldrig, eftersom kraven bara gäller företag och inte dem som köper varorna",
+        "Det leder bara till uppsägningar och dyrare varor och kan inte ge någon nytta på längre sikt"
+      ],
+      "correct": 1,
+      "explanation": "Det kan till exempel bli dyrare varor på kort sikt men bättre miljö på lång sikt."
+    },
+    {
+      "id": 8,
+      "question": "Vad kan ett hushåll göra som bidrar till en cirkulär ekonomi?",
+      "options": [
+        "Laga kläder och köpa begagnat",
+        "Byta telefon varje år och slänga den gamla",
+        "Köpa engångsprodukter",
+        "Köpa nytt så fort något går sönder"
+      ],
+      "correct": 0,
+      "explanation": "Konsumenternas val påverkar vad företagen producerar."
+    },
+    {
+      "id": 9,
+      "question": "Varför räcker det inte att bara Sverige får en hållbar ekonomi?",
+      "options": [
+        "Miljöproblem är globala och kräver att länder samarbetar",
+        "Sverige handlar inte med andra länder och påverkas därför inte av dem",
+        "Utsläpp stannar inom landets gränser, så varje land drabbas bara av sina egna",
+        "Det är bara FN som får besluta om hur varje lands ekonomi ska skötas"
+      ],
+      "correct": 0,
+      "explanation": "Vid klimatmötet COP26 i Glasgow 2021 förhandlade nästan 200 länder."
+    },
+    {
+      "id": 10,
+      "question": "Varför har klyftan ökat mellan löntagare och dem som äger mycket kapital?",
+      "options": [
+        "Löner har beskattats allt lägre, vilket mest har gynnat dem som lever av kapital",
+        "Alla äger ungefär lika mycket aktier, men löntagarna har fått sämre ränta",
+        "Sveriges BNP har minskat, så att bara lönerna har kunnat fortsätta att öka",
+        "Kapital har gett god avkastning, beskattas lägre än arbete och ägs av få"
+      ],
+      "correct": 3,
+      "explanation": "Kapital är till exempel bostäder, aktier och fonder."
+    },
+    {
+      "id": 11,
+      "question": "Vad menas med en segregerad stad?",
+      "options": [
+        "En stad där alla grupper bor blandat och har ungefär samma inkomst och utbildning",
+        "En stad där de flesta företag har flyttat ut så att nästan alla måste pendla till jobbet",
+        "En stad där grupper lever åtskilda efter till exempel inkomst, utbildning eller bakgrund",
+        "En stad som sorterar och återvinner sitt avfall i olika delar för att bli mer hållbar"
+      ],
+      "correct": 2,
+      "explanation": "Stora klyftor kan minska förtroendet för samhället, alltså påverka den sociala hållbarheten."
+    },
+    {
+      "id": 12,
+      "question": "Varför är omställningen till en hållbar ekonomi svår för politiker?",
+      "options": [
+        "Staten saknar helt verktyg som skatter, subventioner och lagar för att påverka utsläppen",
+        "Åtgärderna kan krocka med andra mål och förändra vardagen för människor och företag",
+        "Klimatet påverkas inte av produktion och konsumtion, så besluten får ingen effekt alls",
+        "Riksbanken ensam bestämmer om miljöskatter, så politikerna kan bara ge råd om dem"
+      ],
+      "correct": 1,
+      "explanation": "Politiska mål är ofta högre levnadsstandard, hög sysselsättning och låg inflation. Klimatbeslut kan påverka dem."
+    }
+  ]
+}

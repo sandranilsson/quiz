@@ -1,11 +1,35 @@
 [
   {
-    "id": "samhallsekonomi",
-    "title": "Samhällsekonomi åk 9",
+    "id": "samhallsekonomi-1",
+    "title": "Ekonomi 1: Kretsloppet",
     "subject": "Samhällskunskap",
-    "description": "Ekonomiska kretsloppet, konjunkturer, politisk styrning och hållbar ekonomi",
+    "description": "Aktörerna och sambanden mellan dem",
     "date": "2026-11-30",
-    "questionCount": 68
+    "questionCount": 19
+  },
+  {
+    "id": "samhallsekonomi-2",
+    "title": "Ekonomi 2: Händelser och konjunkturer",
+    "subject": "Samhällskunskap",
+    "description": "Scenarier, högkonjunktur, lågkonjunktur och hur aktörerna påverkas",
+    "date": "2026-11-30",
+    "questionCount": 22
+  },
+  {
+    "id": "samhallsekonomi-3",
+    "title": "Ekonomi 3: Politik, system och mått",
+    "subject": "Samhällskunskap",
+    "description": "Finanspolitik, penningpolitik, ekonomiska system, BNP och HDI",
+    "date": "2026-11-30",
+    "questionCount": 15
+  },
+  {
+    "id": "samhallsekonomi-4",
+    "title": "Ekonomi 4: Hållbar ekonomi",
+    "subject": "Samhällskunskap",
+    "description": "Hållbar utveckling, cirkulär ekonomi och ekonomiska klyftor",
+    "date": "2026-11-30",
+    "questionCount": 12
   },
   {
     "id": "organisk-kemi",

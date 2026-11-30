@@ -1,0 +1,236 @@
+{
+  "title": "Ekonomi 1: Kretsloppet",
+  "subject": "Samhällskunskap",
+  "description": "Aktörerna och sambanden mellan dem",
+  "generated": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vilka är de fyra aktörerna i det ekonomiska kretsloppet enligt läroboken?",
+      "options": [
+        "Hushåll, företag, offentlig sektor och banker",
+        "Hushåll, företag, riksdagen och börserna",
+        "Staten, regionerna, kommunerna och bankerna",
+        "Konsumenter, producenter, löner och skatter"
+      ],
+      "correct": 0,
+      "explanation": "Aktörer är de som agerar i kretsloppet. Lärarens bildspel lyfter också global handel (utlandet)."
+    },
+    {
+      "id": 2,
+      "question": "Vad är ett hushåll?",
+      "options": [
+        "Alla människor som arbetar på samma företag",
+        "En byggnad där det finns minst två vuxna",
+        "En familj med barn och gemensam ekonomi i en kommun",
+        "En eller flera människor som bor tillsammans"
+      ],
+      "correct": 3,
+      "explanation": "Även en person som bor ensam är ett hushåll."
+    },
+    {
+      "id": 3,
+      "question": "Vilka ingår i den offentliga sektorn?",
+      "options": [
+        "Stat, banker och börsen",
+        "Kommuner, privata företag och hushåll",
+        "Stat, regioner och kommuner",
+        "Alla företag som säljer till allmänheten"
+      ],
+      "correct": 2,
+      "explanation": "Den offentliga sektorn är både arbetsgivare och betalar för välfärden."
+    },
+    {
+      "id": 4,
+      "question": "Vilken är företagens huvudsakliga roll i kretsloppet?",
+      "options": [
+        "Att ta in skatt och fördela bidrag och välfärd",
+        "Att producera varor och tjänster och ge människor arbete",
+        "Att bestämma styrräntan och hålla priserna stabila",
+        "Att förvara hushållens sparpengar och låna ut dem"
+      ],
+      "correct": 1,
+      "explanation": "Företagen säljer varor och tjänster och betalar löner. De kan vara privat, offentligt eller kooperativt ägda."
+    },
+    {
+      "id": 5,
+      "question": "Vilken roll har bankerna?",
+      "options": [
+        "De bestämmer hur höga skatterna och bidragen ska vara i landet",
+        "De är en länk mellan dem som har pengar över och dem som behöver låna",
+        "De producerar de flesta av de varor som hushållen köper",
+        "De betalar ut barnbidrag och sjukpenning till hushållen"
+      ],
+      "correct": 1,
+      "explanation": "Sparare lånar i praktiken ut pengar till banken och får ränta. Låntagare betalar ränta."
+    },
+    {
+      "id": 6,
+      "question": "Är Riksbanken samma sak som de vanliga bankerna i kretsloppet?",
+      "options": [
+        "Nej, Riksbanken är Sveriges centralbank och styr penningpolitiken",
+        "Ja, det är den största banken där hushållen har sina lönekonton",
+        "Nej, Riksbanken är ett privat företag som äger de andra bankerna",
+        "Ja, och den bestämmer dessutom statsbudgeten"
+      ],
+      "correct": 0,
+      "explanation": "Hushåll och företag sparar och lånar i vanliga banker. Riksbanken påverkar räntan med styrräntan."
+    },
+    {
+      "id": 7,
+      "question": "Vad går från hushållen till företagen i kretsloppet?",
+      "options": [
+        "Löner och betalning för varor och tjänster",
+        "Skatt, barnbidrag och andra sorters bidrag",
+        "Styrränta, statsbudget och subventioner",
+        "Arbetskraft och betalning för varor och tjänster"
+      ],
+      "correct": 3,
+      "explanation": "Hushållen arbetar åt företagen och handlar av dem. Tillbaka får de löner, varor och tjänster."
+    },
+    {
+      "id": 8,
+      "question": "Vad går från företagen till hushållen?",
+      "options": [
+        "Skatt och sparande",
+        "Barnbidrag och bostadsbidrag",
+        "Löner, varor och tjänster",
+        "Betalning för mat och hyra"
+      ],
+      "correct": 2,
+      "explanation": "Pengarna går i en riktning och arbete, varor eller tjänster ofta i den andra."
+    },
+    {
+      "id": 9,
+      "question": "Vad ger hushållen den offentliga sektorn, och vad får de tillbaka?",
+      "options": [
+        "De ger lån och sparande och får i gengäld vinst och aktier",
+        "De ger bidrag och subventioner och får i gengäld skatt",
+        "De ger skatt och arbetskraft och får löner, bidrag och välfärd",
+        "De ger varor och tjänster och får i gengäld ränta och lån"
+      ],
+      "correct": 2,
+      "explanation": "Välfärd är till exempel skola, vård och omsorg. Många arbetar dessutom i offentlig sektor."
+    },
+    {
+      "id": 10,
+      "question": "Vilket samband finns mellan företagen och den offentliga sektorn?",
+      "options": [
+        "Företagen får ta in skatt och betalar i gengäld ut bidrag till kommunen",
+        "Företagen betalar skatt och får service, bidrag och subventioner",
+        "Företagen betalar ränta till kommunen för att få använda vägar och skolor",
+        "De har inget ekonomiskt samband eftersom företagen är privat ägda"
+      ],
+      "correct": 1,
+      "explanation": "Företagen behöver till exempel vägar och utbildad arbetskraft. Den offentliga sektorn köper också varor och tjänster."
+    },
+    {
+      "id": 11,
+      "question": "Vad händer med pengar som ett hushåll sparar på banken?",
+      "options": [
+        "Banken kan låna ut dem till andra hushåll och företag",
+        "De försvinner ur ekonomin tills hushållet tar ut dem",
+        "De skickas till staten som skatt",
+        "De ges till företag som gåvor"
+      ],
+      "correct": 0,
+      "explanation": "Så kan sparande bli till exempel bostadslån eller investeringar."
+    },
+    {
+      "id": 12,
+      "question": "Varför betalar en låntagare ränta?",
+      "options": [
+        "Det är en skatt på lånet som banken samlar in och som går direkt till hushållets egen kommun",
+        "Det är en amortering som gör att själva lånet blir mindre för varje månad som går",
+        "Det är en avgift som alla med lönekonto betalar, oavsett om de har lån eller inte",
+        "Det är priset för att låna, och ersätter också risken att pengarna inte betalas tillbaka"
+      ],
+      "correct": 3,
+      "explanation": "Ju större risk för långivaren, desto högre ränta."
+    },
+    {
+      "id": 13,
+      "question": "Vad är bruttoinkomst?",
+      "options": [
+        "Pengarna som är kvar efter skatt",
+        "Lönen efter att hyra och mat är betalda",
+        "Ett företags vinst efter alla kostnader",
+        "Lönen innan skatten har dragits"
+      ],
+      "correct": 3,
+      "explanation": "Brutto = före avdrag."
+    },
+    {
+      "id": 14,
+      "question": "Lisa har 30 000 kr i lön, betalar 9 000 kr i skatt och får 1 250 kr i bidrag. Vad är hennes disponibla inkomst?",
+      "options": [
+        "21 000 kr",
+        "31 250 kr",
+        "22 250 kr",
+        "39 000 kr"
+      ],
+      "correct": 2,
+      "explanation": "30 000 − 9 000 + 1 250 = 22 250 kr. Disponibel inkomst är lön efter skatt plus bidrag, det hushållet har att använda."
+    },
+    {
+      "id": 15,
+      "question": "Vad betyder det att ett företag går med vinst?",
+      "options": [
+        "Kostnaderna är större än intäkterna",
+        "Intäkterna är större än kostnaderna",
+        "Försäljningen är större än förra månaden",
+        "Företaget har inga lån"
+      ],
+      "correct": 1,
+      "explanation": "Omvänt: större kostnader än intäkter ger förlust, och kan till slut leda till konkurs."
+    },
+    {
+      "id": 16,
+      "question": "Vem betalar för den kostnadsfria skolan?",
+      "options": [
+        "Hushåll och företag genom skatter och avgifter",
+        "Ingen betalar, eftersom skolan är helt gratis",
+        "Bankerna, genom räntan de tar ut på lån",
+        "Företagen som säljer böcker och skolmaterial"
+      ],
+      "correct": 0,
+      "explanation": "Skolan är avgiftsfri för eleven men finansieras gemensamt."
+    },
+    {
+      "id": 17,
+      "question": "Vad kallas det när Sverige säljer varor till ett annat land?",
+      "options": [
+        "Export",
+        "Import",
+        "Inflation",
+        "Investering"
+      ],
+      "correct": 0,
+      "explanation": "Export = säljer till utlandet. Import = köper från utlandet."
+    },
+    {
+      "id": 18,
+      "question": "Varför kan en fabriksstängning i ett annat land påverka svenska hushåll?",
+      "options": [
+        "Svenska hushåll betalar skatt till det andra landet och får därför mindre pengar kvar",
+        "Riksbanken måste då enligt lag stänga motsvarande fabriker i Sverige tills allt är löst",
+        "Det kan den knappast, eftersom varje lands ekonomiska kretslopp är avskilt från de andra",
+        "Ekonomin är global, så brist på delar och varor kan stoppa produktion och höja priser här"
+      ],
+      "correct": 3,
+      "explanation": "Under pandemin ledde stängda fabriker och gränser till brist på varor och reservdelar i Sverige."
+    },
+    {
+      "id": 19,
+      "question": "Kretsloppsmodellen är en förenkling. Vad menas med det?",
+      "options": [
+        "Den stämmer bara för länder med planekonomi, eftersom de är enklare att beskriva",
+        "Den visar bara de pengar som finns som kontanter och inte pengar på bankkonton",
+        "Den visar de viktigaste sambanden men inte allt som händer i verkligheten",
+        "Den visar exakt vad varje hushåll gör men säger ingenting om företag och banker"
+      ],
+      "correct": 2,
+      "explanation": "Till exempel kan utlandet, organisationer och naturen också påverka ekonomin."
+    }
+  ]
+}

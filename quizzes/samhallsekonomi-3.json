@@ -1,0 +1,188 @@
+{
+  "title": "Ekonomi 3: Politik, system och mått",
+  "subject": "Samhällskunskap",
+  "description": "Finanspolitik, penningpolitik, ekonomiska system, BNP och HDI",
+  "generated": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vad är finanspolitik?",
+      "options": [
+        "Riksbankens styrning av ekonomin genom styrränta och inflationsmål",
+        "Statens styrning av ekonomin genom skatter och offentliga utgifter",
+        "Bankernas styrning av vilka hushåll och företag som får lån",
+        "Företagens styrning av priser, löner och egna investeringar"
+      ],
+      "correct": 1,
+      "explanation": "Regeringen lägger förslag i statsbudgeten, som riksdagen beslutar om."
+    },
+    {
+      "id": 2,
+      "question": "Vad är penningpolitik?",
+      "options": [
+        "Riksbankens påverkan på ekonomin, främst genom styrräntan",
+        "Regeringens påverkan på ekonomin, främst genom skatter och bidrag",
+        "Riksdagens påverkan på ekonomin, främst genom statsbudgeten",
+        "Bankernas påverkan på ekonomin, främst genom vilka priser varor har"
+      ],
+      "correct": 0,
+      "explanation": "Målet är framför allt stabil inflation."
+    },
+    {
+      "id": 3,
+      "question": "Vilket inflationsmål har Riksbanken?",
+      "options": [
+        "0 procent per år",
+        "Omkring 10 procent per år",
+        "Lika högt som BNP-tillväxten",
+        "Omkring 2 procent per år"
+      ],
+      "correct": 3,
+      "explanation": "En stabil inflation gör att hushåll och företag vågar planera, investera och anställa."
+    },
+    {
+      "id": 4,
+      "question": "Det är lågkonjunktur. Vilken åtgärd i finanspolitiken stimulerar ekonomin?",
+      "options": [
+        "Höja skatter, minska bidrag och skjuta upp bygget av vägar",
+        "Höja styrräntan så att det blir dyrare för företag att låna",
+        "Sänka bidragen till kommunerna så att staten kan spara mer",
+        "Sänka skatter, öka bidrag och investera i vägar och järnvägar"
+      ],
+      "correct": 3,
+      "explanation": "Stimulera = ge ekonomin fart. Staten kan även låna pengar till det."
+    },
+    {
+      "id": 5,
+      "question": "Det är högkonjunktur med risk för överhettning. Hur kan regeringen strama åt?",
+      "options": [
+        "Sänka skatter och höja bidrag",
+        "Låna mer för att öka konsumtionen",
+        "Höja skatter eller minska utgifter",
+        "Sänka styrräntan"
+      ],
+      "correct": 2,
+      "explanation": "Åtstramning dämpar efterfrågan. Styrräntan är Riksbankens verktyg, inte regeringens."
+    },
+    {
+      "id": 6,
+      "question": "Inflationen är mycket hög. Vad gör Riksbanken troligast?",
+      "options": [
+        "Sänker styrräntan så att fler vill låna och konsumera",
+        "Höjer styrräntan för att dämpa konsumtion och investeringar",
+        "Sänker inkomstskatten så att hushållen får mer att handla för",
+        "Höjer barnbidraget så att familjerna klarar de nya priserna"
+      ],
+      "correct": 1,
+      "explanation": "Dyrare lån och mer lönsamt sparande minskar efterfrågan."
+    },
+    {
+      "id": 7,
+      "question": "Riksbanken sänker styrräntan. Vilken följd är troligast?",
+      "options": [
+        "Det blir billigare att låna, så konsumtion och investeringar ökar",
+        "Det blir dyrare att låna, så konsumtion och investeringar minskar",
+        "Sparande ger högre ränta, så hushållen sparar mer och handlar mindre",
+        "Skatten på företag sänks, så att de får råd att betala högre löner"
+      ],
+      "correct": 0,
+      "explanation": "Därför används räntesänkning för att stimulera ekonomin."
+    },
+    {
+      "id": 8,
+      "question": "Vem gör vad? Välj det påstående som stämmer.",
+      "options": [
+        "Regeringen sköter finanspolitiken och Riksbanken penningpolitiken",
+        "Riksbanken sköter finanspolitiken och regeringen penningpolitiken",
+        "Kommunerna bestämmer styrräntan",
+        "Bankerna beslutar om statsbudgeten"
+      ],
+      "correct": 0,
+      "explanation": "Minnesregel: penningpolitik handlar om pengarnas värde och räntan."
+    },
+    {
+      "id": 9,
+      "question": "Vad är ett möjligt problem med stora skattesänkningar?",
+      "options": [
+        "Hushållen får mindre disponibel inkomst och kan därför handla för mindre",
+        "Företagen får inte längre anställa fler eftersom efterfrågan blir lagstyrd",
+        "Riksbanken förlorar sin styrränta eftersom den betalas med skattepengar",
+        "Det kan bli mindre pengar till välfärden eller större statlig upplåning"
+      ],
+      "correct": 3,
+      "explanation": "Politiska beslut har ofta både vinster och kostnader, och partierna prioriterar olika."
+    },
+    {
+      "id": 10,
+      "question": "Vad styr priser och produktion i en marknadsekonomi?",
+      "options": [
+        "En central statlig plan",
+        "Riksdagens prislista",
+        "Utbud och efterfrågan",
+        "Kundernas skatt"
+      ],
+      "correct": 2,
+      "explanation": "Företag konkurrerar om kunderna."
+    },
+    {
+      "id": 11,
+      "question": "Vad kännetecknar en planekonomi?",
+      "options": [
+        "Företagen konkurrerar fritt och priserna ändras efter utbud och efterfrågan",
+        "Staten bestämmer vad som produceras och till vilket pris",
+        "Kunderna äger alla företag och röstar om priset på varje enskild vara",
+        "Staten äger inga företag utan nöjer sig med att ta in skatt av dem"
+      ],
+      "correct": 1,
+      "explanation": "En nackdel är risken för brist på vissa varor och överflöd av andra."
+    },
+    {
+      "id": 12,
+      "question": "Varför brukar Sverige kallas en blandekonomi?",
+      "options": [
+        "Halva landet använder kronor och halva använder euro som valuta",
+        "Marknaden finns, men staten reglerar den med lagar och omfördelar med skatter",
+        "Staten äger alla företag, men marknaden bestämmer alla priser och löner",
+        "Sverige både exporterar och importerar varor, alltså blandas ekonomierna"
+      ],
+      "correct": 1,
+      "explanation": "Privata företag finns sida vid sida med offentligt finansierad välfärd."
+    },
+    {
+      "id": 13,
+      "question": "Vad är BNP?",
+      "options": [
+        "Värdet av alla varor och tjänster som produceras i ett land under ett år",
+        "Värdet av alla skatter och avgifter som ett land tar in under ett år",
+        "Värdet av alla löner som betalas ut till hushållen i ett land under en månad",
+        "Värdet av alla varor och tjänster som ett land köper från utlandet under ett år"
+      ],
+      "correct": 0,
+      "explanation": "Ökar BNP talar man om ekonomisk tillväxt."
+    },
+    {
+      "id": 14,
+      "question": "Vilka tre områden bygger HDI på?",
+      "options": [
+        "Total produktion, inflation och arbetslöshet",
+        "Demokrati, miljöpåverkan och jämställdhet",
+        "Skattenivå, hushållens sparande och export",
+        "Förväntad livslängd, utbildning och inkomst"
+      ],
+      "correct": 3,
+      "explanation": "HDI visar mer om hur människor har det än vad BNP gör."
+    },
+    {
+      "id": 15,
+      "question": "Ett land har hög BNP. Vad kan du ändå inte veta utifrån det?",
+      "options": [
+        "Värdet av det som produceras under året",
+        "Om landets produktion är större än noll",
+        "Hur inkomsterna är fördelade mellan invånarna",
+        "Hur värdet kan jämföras med förra årets"
+      ],
+      "correct": 2,
+      "explanation": "BNP säger inte heller något om miljöpåverkan eller obetalt hemarbete."
+    }
+  ]
+}

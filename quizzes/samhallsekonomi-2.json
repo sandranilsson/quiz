@@ -1,0 +1,272 @@
+{
+  "title": "Ekonomi 2: Händelser och konjunkturer",
+  "subject": "Samhällskunskap",
+  "description": "Scenarier, högkonjunktur, lågkonjunktur och hur aktörerna påverkas",
+  "generated": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "En stor fabrik säger upp 500 anställda. Vad händer troligast i kommunen?",
+      "options": [
+        "Skatteintäkterna ökar och butikerna säljer mer varor",
+        "Skatteintäkterna minskar och butikerna säljer mindre",
+        "Hushållen i kommunen får högre disponibel inkomst",
+        "Kommunens kostnader för stöd och bidrag minskar"
+      ],
+      "correct": 1,
+      "explanation": "Förlorad lön ger mindre konsumtion och mindre skatt, samtidigt som behovet av stöd ökar."
+    },
+    {
+      "id": 2,
+      "question": "Arbetslösheten ökar. Hur påverkas den offentliga sektorns ekonomi?",
+      "options": [
+        "Mer pengar kommer in och mindre går ut",
+        "Mindre pengar kommer in och mer går ut",
+        "Både inkomster och utgifter försvinner",
+        "Den påverkas inte, bara hushållen drabbas"
+      ],
+      "correct": 1,
+      "explanation": "Färre betalar inkomstskatt och fler behöver bidrag eller utbildning."
+    },
+    {
+      "id": 3,
+      "question": "Bankerna höjer räntan kraftigt. Vad händer troligast för en familj med stort bostadslån?",
+      "options": [
+        "De får högre kostnader och handlar mindre",
+        "De får lägre kostnader och handlar mer",
+        "Deras lön höjs lika mycket som räntan",
+        "Ingenting, eftersom bara nya lån kan påverkas"
+      ],
+      "correct": 0,
+      "explanation": "Mer pengar till ränta ger mindre kvar till annat. Då säljer även företagen mindre. (Gäller lån med rörlig ränta direkt.)"
+    },
+    {
+      "id": 4,
+      "question": "Räntan höjs. Vilken grupp kan tjäna på det?",
+      "options": [
+        "De som har stora lån",
+        "Företag som behöver låna till nya maskiner",
+        "Familjer som precis ska köpa bostad",
+        "De som har pengar sparade på räntekonto"
+      ],
+      "correct": 3,
+      "explanation": "Sparare får mer i ränta medan låntagare får betala mer."
+    },
+    {
+      "id": 5,
+      "question": "Staten sänker inkomstskatten. Vilken kedja är troligast på kort sikt?",
+      "options": [
+        "Hushållen får mindre pengar, handlar mer och företagen säger upp personal",
+        "Hushållen får mer pengar, handlar mindre och företagen kan anställa fler",
+        "Hushållen får mer pengar, handlar mer och företagen kan anställa fler",
+        "Hushållen handlar mindre, företagen säljer mer och staten får in mer skatt"
+      ],
+      "correct": 2,
+      "explanation": "Men staten får mindre skatt per intjänad krona, vilket kan påverka välfärden."
+    },
+    {
+      "id": 6,
+      "question": "Kommunen måste spara och säger upp personal i skolan. Vem påverkas?",
+      "options": [
+        "Bara kommunens politiker, eftersom det är de som har fattat beslutet",
+        "Bara de privata företag i kommunen som säljer varor till andra länder",
+        "Både de anställda, eleverna och företagen där de anställda handlar",
+        "Ingen utanför den offentliga sektorn, eftersom skolan inte är ett företag"
+      ],
+      "correct": 2,
+      "explanation": "Allt hänger ihop: mindre lön ger mindre konsumtion, och servicen kan bli sämre."
+    },
+    {
+      "id": 7,
+      "question": "Oroligheter i Mellanöstern gör att utbudet av olja minskar. Vad händer troligast?",
+      "options": [
+        "Oljan blir billigare, vilket minskar kostnaderna för företag och hushåll",
+        "Oljan blir dyrare, vilket ökar kostnaderna för företag och hushåll",
+        "Priset blir oförändrat eftersom olja köps och säljs på hela världsmarknaden",
+        "Svenska hushåll får högre lön som automatiskt täcker det dyrare bränslet"
+      ],
+      "correct": 1,
+      "explanation": "Dyrare bensin och transporter kan även göra andra varor dyrare."
+    },
+    {
+      "id": 8,
+      "question": "Torka förstör en stor del av världens kaffeskörd, men folk vill köpa lika mycket kaffe. Vad händer?",
+      "options": [
+        "Utbudet minskar och priset stiger",
+        "Utbudet ökar och priset sjunker",
+        "Efterfrågan försvinner och kaffet blir gratis",
+        "Priset sjunker eftersom kaffet är sällsynt"
+      ],
+      "correct": 0,
+      "explanation": "Lite utbud och oförändrad efterfrågan ger högre pris. Extremväder kan alltså påverka kretsloppet."
+    },
+    {
+      "id": 9,
+      "question": "Du säljer glass på stranden en solig dag. Plötsligt kommer 15 andra glassförsäljare. Vad händer troligast med priset?",
+      "options": [
+        "Det stiger eftersom utbudet av glass ökar",
+        "Det stiger eftersom efterfrågan blir mindre",
+        "Det ligger kvar eftersom vädret är detsamma",
+        "Det sjunker eftersom utbudet och konkurrensen ökar"
+      ],
+      "correct": 3,
+      "explanation": "Fler säljare om samma kunder pressar priset."
+    },
+    {
+      "id": 10,
+      "question": "Många hushåll blir oroliga och börjar spara istället för att handla. Vad kan bli följden?",
+      "options": [
+        "Företagen säljer mer och behöver anställa personal",
+        "Den offentliga sektorn får in mer skatt från handeln",
+        "Priserna stiger snabbt eftersom efterfrågan blir större",
+        "Företagen säljer mindre och kan behöva säga upp personal"
+      ],
+      "correct": 3,
+      "explanation": "Det en person lägger ut blir någon annans inkomst. Minskad konsumtion sprider sig i kretsloppet."
+    },
+    {
+      "id": 11,
+      "question": "Vad är en konjunktur?",
+      "options": [
+        "Långsiktig ökning av ett lands befolkning under flera hundra år",
+        "Regeringens plan för hur nästa års pengar ska användas i landet",
+        "Kortsiktiga svängningar i ekonomin mellan bättre och sämre tider",
+        "Den ränta som Riksbanken bestämmer för att styra bankernas utlåning"
+      ],
+      "correct": 2,
+      "explanation": "Sveriges BNP har vuxit över lång tid, men med upp- och nedgångar på vägen."
+    },
+    {
+      "id": 12,
+      "question": "Vad kännetecknar en högkonjunktur?",
+      "options": [
+        "Liten efterfrågan, många uppsägningar och låg skatteinkomst",
+        "Stor efterfrågan, företagen går bra och arbetslösheten är låg",
+        "Fallande konsumtion och få investeringar",
+        "Att staten bestämmer alla priser"
+      ],
+      "correct": 1,
+      "explanation": "Goda tider: ekonomin växer."
+    },
+    {
+      "id": 13,
+      "question": "Vad kännetecknar en lågkonjunktur?",
+      "options": [
+        "Liten efterfrågan, företag har svårt att sälja och arbetslösheten ökar",
+        "Stor efterfrågan, brist på arbetskraft och löner som stiger snabbt",
+        "Många investeringar, god försäljning och företag som nyanställer",
+        "Ökad konsumtion, låg arbetslöshet och växande skatteintäkter"
+      ],
+      "correct": 0,
+      "explanation": "Dåliga tider: ekonomin bromsar."
+    },
+    {
+      "id": 14,
+      "question": "Vad är inflation?",
+      "options": [
+        "Att priserna stiger så att pengarna blir mindre värda",
+        "Att priserna sjunker så att pengarna blir mindre värda",
+        "Att lönerna är oförändrade i flera år",
+        "Att staten trycker upp ny statsbudget"
+      ],
+      "correct": 0,
+      "explanation": "Får man mindre för samma pengar har pengarna tappat i värde."
+    },
+    {
+      "id": 15,
+      "question": "Hur kan en högkonjunktur leda till överhettning och inflation?",
+      "options": [
+        "Många blir arbetslösa, vilket gör att företagen måste höja priserna",
+        "Ingen vill handla, så företagen höjer lönerna och sedan priserna",
+        "Staten får in så lite skatt att pengarna förlorar hela sitt värde",
+        "Företag konkurrerar om personal, höjer lönerna och sedan priserna"
+      ],
+      "correct": 3,
+      "explanation": "Högre löner ger ökad efterfrågan och högre kostnader. Priserna stiger och nya lönekrav kan komma."
+    },
+    {
+      "id": 16,
+      "question": "Maten för en familj kostade 1 000 kr och kostar nu 1 200 kr. Lönen är oförändrad. Vad betyder det?",
+      "options": [
+        "Familjen får råd med mer än förut",
+        "Familjens pengar har blivit mer värda",
+        "Familjen får råd med mindre än förut",
+        "Det är ett tecken på att priserna faller"
+      ],
+      "correct": 2,
+      "explanation": "Köpkraften minskar när priserna stiger mer än inkomsten."
+    },
+    {
+      "id": 17,
+      "question": "Vilken är den rätta kedjan i en nedåtgående spiral?",
+      "options": [
+        "Uppsägningar → ökad konsumtion → företagen går bättre → fler uppsägningar",
+        "Minskad konsumtion → företagen går sämre → uppsägningar → ännu mindre konsumtion",
+        "Ökad konsumtion → företagen går sämre → fler får jobb → mer skatt",
+        "Mer skatt → färre arbetslösa → mindre konsumtion → högre vinster"
+      ],
+      "correct": 1,
+      "explanation": "Spiralen förstärker sig själv. I goda tider går den åt andra hållet."
+    },
+    {
+      "id": 18,
+      "question": "Hur påverkas hushållen vanligen av en lågkonjunktur?",
+      "options": [
+        "Fler får jobb och lönerna stiger snabbare än vanligt",
+        "Fler blir arbetslösa och hushållen har mindre att handla för",
+        "Alla får automatiskt lägre skatt och mer att handla för",
+        "Hushållen märker inget, eftersom bara företagen drabbas"
+      ],
+      "correct": 1,
+      "explanation": "Även de med jobb kan bli försiktiga och spara mer."
+    },
+    {
+      "id": 19,
+      "question": "Hur påverkas företagen vanligen av en högkonjunktur?",
+      "options": [
+        "De säljer mer, investerar och anställer, men kan få svårt att hitta personal",
+        "De säljer mindre, skjuter upp investeringar och säger upp personal, trots att det finns gott om sökande",
+        "De säljer mer men slutar investera och anställa, eftersom efterfrågan redan är så stor som den kan bli",
+        "De säljer lika mycket som förut men får gott om arbetskraft, eftersom många då söker jobb"
+      ],
+      "correct": 0,
+      "explanation": "Brist på arbetskraft är en risk i goda tider."
+    },
+    {
+      "id": 20,
+      "question": "Hur påverkas den offentliga sektorn av en högkonjunktur?",
+      "options": [
+        "Skatteintäkterna minskar och utgifterna för arbetslöshet ökar",
+        "Skatteintäkterna ökar och utgifterna för arbetslöshet ökar lika mycket",
+        "Skatteintäkterna minskar och utgifterna för arbetslöshet försvinner",
+        "Skatteintäkterna ökar och utgifterna för arbetslöshet minskar"
+      ],
+      "correct": 3,
+      "explanation": "Många arbetar, handlar och betalar skatt."
+    },
+    {
+      "id": 21,
+      "question": "Varför är en lågkonjunktur dubbelt besvärlig för den offentliga sektorn?",
+      "options": [
+        "Den får in mer skatt men får inte använda pengarna till stöd",
+        "Den måste både höja styrräntan och sänka priserna i butikerna",
+        "Den får in mindre skatt samtidigt som behovet av stöd ökar",
+        "Den får in lika mycket skatt men alla priser fördubblas för den"
+      ],
+      "correct": 2,
+      "explanation": "Inkomsterna går ner och utgifterna upp."
+    },
+    {
+      "id": 22,
+      "question": "Vad märker bankerna troligast av i en lågkonjunktur?",
+      "options": [
+        "Fler vill låna till stora investeringar och nästan alla betalar tillbaka i god tid",
+        "Bankerna får ta över skatteintäkterna och behöver därför inte låna ut några pengar",
+        "Fler kan få svårt att betala sina lån och färre vill låna till investeringar",
+        "Alla slutar spara på banken, eftersom lånen då blir helt förbjudna för företag"
+      ],
+      "correct": 2,
+      "explanation": "När hushåll och företag får det sämre ökar risken för långivaren. (Resonemang utifrån kretsloppet.)"
+    }
+  ]
+}
