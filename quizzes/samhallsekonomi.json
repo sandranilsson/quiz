@@ -1,0 +1,824 @@
+{
+  "title": "Samhällsekonomi åk 9",
+  "subject": "Samhällskunskap",
+  "description": "Ekonomiska kretsloppet, konjunkturer, politisk styrning och hållbar ekonomi",
+  "generated": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vilka är de fyra aktörerna i det ekonomiska kretsloppet enligt läroboken?",
+      "options": [
+        "Hushåll, företag, offentlig sektor och banker",
+        "Hushåll, företag, riksdagen och börserna",
+        "Staten, regionerna, kommunerna och bankerna",
+        "Konsumenter, producenter, löner och skatter"
+      ],
+      "correct": 0,
+      "explanation": "Aktörer är de som agerar i kretsloppet. Lärarens bildspel lyfter också global handel (utlandet)."
+    },
+    {
+      "id": 2,
+      "question": "Vad är ett hushåll?",
+      "options": [
+        "Alla människor som arbetar på samma företag",
+        "En byggnad där det finns minst två vuxna",
+        "En familj med barn och gemensam ekonomi i en kommun",
+        "En eller flera människor som bor tillsammans"
+      ],
+      "correct": 3,
+      "explanation": "Även en person som bor ensam är ett hushåll."
+    },
+    {
+      "id": 3,
+      "question": "Vilka ingår i den offentliga sektorn?",
+      "options": [
+        "Stat, banker och börsen",
+        "Kommuner, privata företag och hushåll",
+        "Stat, regioner och kommuner",
+        "Alla företag som säljer till allmänheten"
+      ],
+      "correct": 2,
+      "explanation": "Den offentliga sektorn är både arbetsgivare och betalar för välfärden."
+    },
+    {
+      "id": 4,
+      "question": "Vilken är företagens huvudsakliga roll i kretsloppet?",
+      "options": [
+        "Att ta in skatt och fördela bidrag och välfärd",
+        "Att producera varor och tjänster och ge människor arbete",
+        "Att bestämma styrräntan och hålla priserna stabila",
+        "Att förvara hushållens sparpengar och låna ut dem"
+      ],
+      "correct": 1,
+      "explanation": "Företagen säljer varor och tjänster och betalar löner. De kan vara privat, offentligt eller kooperativt ägda."
+    },
+    {
+      "id": 5,
+      "question": "Vilken roll har bankerna?",
+      "options": [
+        "De bestämmer hur höga skatterna och bidragen ska vara i landet",
+        "De är en länk mellan dem som har pengar över och dem som behöver låna",
+        "De producerar de flesta av de varor som hushållen köper",
+        "De betalar ut barnbidrag och sjukpenning till hushållen"
+      ],
+      "correct": 1,
+      "explanation": "Sparare lånar i praktiken ut pengar till banken och får ränta. Låntagare betalar ränta."
+    },
+    {
+      "id": 6,
+      "question": "Är Riksbanken samma sak som de vanliga bankerna i kretsloppet?",
+      "options": [
+        "Nej, Riksbanken är Sveriges centralbank och styr penningpolitiken",
+        "Ja, det är den största banken där hushållen har sina lönekonton",
+        "Nej, Riksbanken är ett privat företag som äger de andra bankerna",
+        "Ja, och den bestämmer dessutom statsbudgeten"
+      ],
+      "correct": 0,
+      "explanation": "Hushåll och företag sparar och lånar i vanliga banker. Riksbanken påverkar räntan med styrräntan."
+    },
+    {
+      "id": 7,
+      "question": "Vad går från hushållen till företagen i kretsloppet?",
+      "options": [
+        "Löner och betalning för varor och tjänster",
+        "Skatt, barnbidrag och andra sorters bidrag",
+        "Styrränta, statsbudget och subventioner",
+        "Arbetskraft och betalning för varor och tjänster"
+      ],
+      "correct": 3,
+      "explanation": "Hushållen arbetar åt företagen och handlar av dem. Tillbaka får de löner, varor och tjänster."
+    },
+    {
+      "id": 8,
+      "question": "Vad går från företagen till hushållen?",
+      "options": [
+        "Skatt och sparande",
+        "Barnbidrag och bostadsbidrag",
+        "Löner, varor och tjänster",
+        "Betalning för mat och hyra"
+      ],
+      "correct": 2,
+      "explanation": "Pengarna går i en riktning och arbete, varor eller tjänster ofta i den andra."
+    },
+    {
+      "id": 9,
+      "question": "Vad ger hushållen den offentliga sektorn, och vad får de tillbaka?",
+      "options": [
+        "De ger lån och sparande och får i gengäld vinst och aktier",
+        "De ger bidrag och subventioner och får i gengäld skatt",
+        "De ger skatt och arbetskraft och får löner, bidrag och välfärd",
+        "De ger varor och tjänster och får i gengäld ränta och lån"
+      ],
+      "correct": 2,
+      "explanation": "Välfärd är till exempel skola, vård och omsorg. Många arbetar dessutom i offentlig sektor."
+    },
+    {
+      "id": 10,
+      "question": "Vilket samband finns mellan företagen och den offentliga sektorn?",
+      "options": [
+        "Företagen får ta in skatt och betalar i gengäld ut bidrag till kommunen",
+        "Företagen betalar skatt och får service, bidrag och subventioner",
+        "Företagen betalar ränta till kommunen för att få använda vägar och skolor",
+        "De har inget ekonomiskt samband eftersom företagen är privat ägda"
+      ],
+      "correct": 1,
+      "explanation": "Företagen behöver till exempel vägar och utbildad arbetskraft. Den offentliga sektorn köper också varor och tjänster."
+    },
+    {
+      "id": 11,
+      "question": "Vad händer med pengar som ett hushåll sparar på banken?",
+      "options": [
+        "Banken kan låna ut dem till andra hushåll och företag",
+        "De försvinner ur ekonomin tills hushållet tar ut dem",
+        "De skickas till staten som skatt",
+        "De ges till företag som gåvor"
+      ],
+      "correct": 0,
+      "explanation": "Så kan sparande bli till exempel bostadslån eller investeringar."
+    },
+    {
+      "id": 12,
+      "question": "Varför betalar en låntagare ränta?",
+      "options": [
+        "Det är en skatt på lånet som banken samlar in och som går direkt till hushållets egen kommun",
+        "Det är en amortering som gör att själva lånet blir mindre för varje månad som går",
+        "Det är en avgift som alla med lönekonto betalar, oavsett om de har lån eller inte",
+        "Det är priset för att låna, och ersätter också risken att pengarna inte betalas tillbaka"
+      ],
+      "correct": 3,
+      "explanation": "Ju större risk för långivaren, desto högre ränta."
+    },
+    {
+      "id": 13,
+      "question": "Vad är bruttoinkomst?",
+      "options": [
+        "Pengarna som är kvar efter skatt",
+        "Lönen efter att hyra och mat är betalda",
+        "Ett företags vinst efter alla kostnader",
+        "Lönen innan skatten har dragits"
+      ],
+      "correct": 3,
+      "explanation": "Brutto = före avdrag."
+    },
+    {
+      "id": 14,
+      "question": "Lisa har 30 000 kr i lön, betalar 9 000 kr i skatt och får 1 250 kr i bidrag. Vad är hennes disponibla inkomst?",
+      "options": [
+        "21 000 kr",
+        "31 250 kr",
+        "22 250 kr",
+        "39 000 kr"
+      ],
+      "correct": 2,
+      "explanation": "30 000 − 9 000 + 1 250 = 22 250 kr. Disponibel inkomst är lön efter skatt plus bidrag, det hushållet har att använda."
+    },
+    {
+      "id": 15,
+      "question": "Vad betyder det att ett företag går med vinst?",
+      "options": [
+        "Kostnaderna är större än intäkterna",
+        "Intäkterna är större än kostnaderna",
+        "Försäljningen är större än förra månaden",
+        "Företaget har inga lån"
+      ],
+      "correct": 1,
+      "explanation": "Omvänt: större kostnader än intäkter ger förlust, och kan till slut leda till konkurs."
+    },
+    {
+      "id": 16,
+      "question": "Vem betalar för den kostnadsfria skolan?",
+      "options": [
+        "Hushåll och företag genom skatter och avgifter",
+        "Ingen betalar, eftersom skolan är helt gratis",
+        "Bankerna, genom räntan de tar ut på lån",
+        "Företagen som säljer böcker och skolmaterial"
+      ],
+      "correct": 0,
+      "explanation": "Skolan är avgiftsfri för eleven men finansieras gemensamt."
+    },
+    {
+      "id": 17,
+      "question": "Vad kallas det när Sverige säljer varor till ett annat land?",
+      "options": [
+        "Export",
+        "Import",
+        "Inflation",
+        "Investering"
+      ],
+      "correct": 0,
+      "explanation": "Export = säljer till utlandet. Import = köper från utlandet."
+    },
+    {
+      "id": 18,
+      "question": "Varför kan en fabriksstängning i ett annat land påverka svenska hushåll?",
+      "options": [
+        "Svenska hushåll betalar skatt till det andra landet och får därför mindre pengar kvar",
+        "Riksbanken måste då enligt lag stänga motsvarande fabriker i Sverige tills allt är löst",
+        "Det kan den knappast, eftersom varje lands ekonomiska kretslopp är avskilt från de andra",
+        "Ekonomin är global, så brist på delar och varor kan stoppa produktion och höja priser här"
+      ],
+      "correct": 3,
+      "explanation": "Under pandemin ledde stängda fabriker och gränser till brist på varor och reservdelar i Sverige."
+    },
+    {
+      "id": 19,
+      "question": "Kretsloppsmodellen är en förenkling. Vad menas med det?",
+      "options": [
+        "Den stämmer bara för länder med planekonomi, eftersom de är enklare att beskriva",
+        "Den visar bara de pengar som finns som kontanter och inte pengar på bankkonton",
+        "Den visar de viktigaste sambanden men inte allt som händer i verkligheten",
+        "Den visar exakt vad varje hushåll gör men säger ingenting om företag och banker"
+      ],
+      "correct": 2,
+      "explanation": "Till exempel kan utlandet, organisationer och naturen också påverka ekonomin."
+    },
+    {
+      "id": 20,
+      "question": "En stor fabrik säger upp 500 anställda. Vad händer troligast i kommunen?",
+      "options": [
+        "Skatteintäkterna ökar och butikerna säljer mer varor",
+        "Skatteintäkterna minskar och butikerna säljer mindre",
+        "Hushållen i kommunen får högre disponibel inkomst",
+        "Kommunens kostnader för stöd och bidrag minskar"
+      ],
+      "correct": 1,
+      "explanation": "Förlorad lön ger mindre konsumtion och mindre skatt, samtidigt som behovet av stöd ökar."
+    },
+    {
+      "id": 21,
+      "question": "Arbetslösheten ökar. Hur påverkas den offentliga sektorns ekonomi?",
+      "options": [
+        "Mer pengar kommer in och mindre går ut",
+        "Mindre pengar kommer in och mer går ut",
+        "Både inkomster och utgifter försvinner",
+        "Den påverkas inte, bara hushållen drabbas"
+      ],
+      "correct": 1,
+      "explanation": "Färre betalar inkomstskatt och fler behöver bidrag eller utbildning."
+    },
+    {
+      "id": 22,
+      "question": "Bankerna höjer räntan kraftigt. Vad händer troligast för en familj med stort bostadslån?",
+      "options": [
+        "De får högre kostnader och handlar mindre",
+        "De får lägre kostnader och handlar mer",
+        "Deras lön höjs lika mycket som räntan",
+        "Ingenting, eftersom bara nya lån kan påverkas"
+      ],
+      "correct": 0,
+      "explanation": "Mer pengar till ränta ger mindre kvar till annat. Då säljer även företagen mindre. (Gäller lån med rörlig ränta direkt.)"
+    },
+    {
+      "id": 23,
+      "question": "Räntan höjs. Vilken grupp kan tjäna på det?",
+      "options": [
+        "De som har stora lån",
+        "Företag som behöver låna till nya maskiner",
+        "Familjer som precis ska köpa bostad",
+        "De som har pengar sparade på räntekonto"
+      ],
+      "correct": 3,
+      "explanation": "Sparare får mer i ränta medan låntagare får betala mer."
+    },
+    {
+      "id": 24,
+      "question": "Staten sänker inkomstskatten. Vilken kedja är troligast på kort sikt?",
+      "options": [
+        "Hushållen får mindre pengar, handlar mer och företagen säger upp personal",
+        "Hushållen får mer pengar, handlar mindre och företagen kan anställa fler",
+        "Hushållen får mer pengar, handlar mer och företagen kan anställa fler",
+        "Hushållen handlar mindre, företagen säljer mer och staten får in mer skatt"
+      ],
+      "correct": 2,
+      "explanation": "Men staten får mindre skatt per intjänad krona, vilket kan påverka välfärden."
+    },
+    {
+      "id": 25,
+      "question": "Kommunen måste spara och säger upp personal i skolan. Vem påverkas?",
+      "options": [
+        "Bara kommunens politiker, eftersom det är de som har fattat beslutet",
+        "Bara de privata företag i kommunen som säljer varor till andra länder",
+        "Både de anställda, eleverna och företagen där de anställda handlar",
+        "Ingen utanför den offentliga sektorn, eftersom skolan inte är ett företag"
+      ],
+      "correct": 2,
+      "explanation": "Allt hänger ihop: mindre lön ger mindre konsumtion, och servicen kan bli sämre."
+    },
+    {
+      "id": 26,
+      "question": "Oroligheter i Mellanöstern gör att utbudet av olja minskar. Vad händer troligast?",
+      "options": [
+        "Oljan blir billigare, vilket minskar kostnaderna för företag och hushåll",
+        "Oljan blir dyrare, vilket ökar kostnaderna för företag och hushåll",
+        "Priset blir oförändrat eftersom olja köps och säljs på hela världsmarknaden",
+        "Svenska hushåll får högre lön som automatiskt täcker det dyrare bränslet"
+      ],
+      "correct": 1,
+      "explanation": "Dyrare bensin och transporter kan även göra andra varor dyrare."
+    },
+    {
+      "id": 27,
+      "question": "Torka förstör en stor del av världens kaffeskörd, men folk vill köpa lika mycket kaffe. Vad händer?",
+      "options": [
+        "Utbudet minskar och priset stiger",
+        "Utbudet ökar och priset sjunker",
+        "Efterfrågan försvinner och kaffet blir gratis",
+        "Priset sjunker eftersom kaffet är sällsynt"
+      ],
+      "correct": 0,
+      "explanation": "Lite utbud och oförändrad efterfrågan ger högre pris. Extremväder kan alltså påverka kretsloppet."
+    },
+    {
+      "id": 28,
+      "question": "Du säljer glass på stranden en solig dag. Plötsligt kommer 15 andra glassförsäljare. Vad händer troligast med priset?",
+      "options": [
+        "Det stiger eftersom utbudet av glass ökar",
+        "Det stiger eftersom efterfrågan blir mindre",
+        "Det ligger kvar eftersom vädret är detsamma",
+        "Det sjunker eftersom utbudet och konkurrensen ökar"
+      ],
+      "correct": 3,
+      "explanation": "Fler säljare om samma kunder pressar priset."
+    },
+    {
+      "id": 29,
+      "question": "Många hushåll blir oroliga och börjar spara istället för att handla. Vad kan bli följden?",
+      "options": [
+        "Företagen säljer mer och behöver anställa personal",
+        "Den offentliga sektorn får in mer skatt från handeln",
+        "Priserna stiger snabbt eftersom efterfrågan blir större",
+        "Företagen säljer mindre och kan behöva säga upp personal"
+      ],
+      "correct": 3,
+      "explanation": "Det en person lägger ut blir någon annans inkomst. Minskad konsumtion sprider sig i kretsloppet."
+    },
+    {
+      "id": 30,
+      "question": "Vad är en konjunktur?",
+      "options": [
+        "Långsiktig ökning av ett lands befolkning under flera hundra år",
+        "Regeringens plan för hur nästa års pengar ska användas i landet",
+        "Kortsiktiga svängningar i ekonomin mellan bättre och sämre tider",
+        "Den ränta som Riksbanken bestämmer för att styra bankernas utlåning"
+      ],
+      "correct": 2,
+      "explanation": "Sveriges BNP har vuxit över lång tid, men med upp- och nedgångar på vägen."
+    },
+    {
+      "id": 31,
+      "question": "Vad kännetecknar en högkonjunktur?",
+      "options": [
+        "Liten efterfrågan, många uppsägningar och låg skatteinkomst",
+        "Stor efterfrågan, företagen går bra och arbetslösheten är låg",
+        "Fallande konsumtion och få investeringar",
+        "Att staten bestämmer alla priser"
+      ],
+      "correct": 1,
+      "explanation": "Goda tider: ekonomin växer."
+    },
+    {
+      "id": 32,
+      "question": "Vad kännetecknar en lågkonjunktur?",
+      "options": [
+        "Liten efterfrågan, företag har svårt att sälja och arbetslösheten ökar",
+        "Stor efterfrågan, brist på arbetskraft och löner som stiger snabbt",
+        "Många investeringar, god försäljning och företag som nyanställer",
+        "Ökad konsumtion, låg arbetslöshet och växande skatteintäkter"
+      ],
+      "correct": 0,
+      "explanation": "Dåliga tider: ekonomin bromsar."
+    },
+    {
+      "id": 33,
+      "question": "Vad är inflation?",
+      "options": [
+        "Att priserna stiger så att pengarna blir mindre värda",
+        "Att priserna sjunker så att pengarna blir mindre värda",
+        "Att lönerna är oförändrade i flera år",
+        "Att staten trycker upp ny statsbudget"
+      ],
+      "correct": 0,
+      "explanation": "Får man mindre för samma pengar har pengarna tappat i värde."
+    },
+    {
+      "id": 34,
+      "question": "Hur kan en högkonjunktur leda till överhettning och inflation?",
+      "options": [
+        "Många blir arbetslösa, vilket gör att företagen måste höja priserna",
+        "Ingen vill handla, så företagen höjer lönerna och sedan priserna",
+        "Staten får in så lite skatt att pengarna förlorar hela sitt värde",
+        "Företag konkurrerar om personal, höjer lönerna och sedan priserna"
+      ],
+      "correct": 3,
+      "explanation": "Högre löner ger ökad efterfrågan och högre kostnader. Priserna stiger och nya lönekrav kan komma."
+    },
+    {
+      "id": 35,
+      "question": "Maten för en familj kostade 1 000 kr och kostar nu 1 200 kr. Lönen är oförändrad. Vad betyder det?",
+      "options": [
+        "Familjen får råd med mer än förut",
+        "Familjens pengar har blivit mer värda",
+        "Familjen får råd med mindre än förut",
+        "Det är ett tecken på att priserna faller"
+      ],
+      "correct": 2,
+      "explanation": "Köpkraften minskar när priserna stiger mer än inkomsten."
+    },
+    {
+      "id": 36,
+      "question": "Vilken är den rätta kedjan i en nedåtgående spiral?",
+      "options": [
+        "Uppsägningar → ökad konsumtion → företagen går bättre → fler uppsägningar",
+        "Minskad konsumtion → företagen går sämre → uppsägningar → ännu mindre konsumtion",
+        "Ökad konsumtion → företagen går sämre → fler får jobb → mer skatt",
+        "Mer skatt → färre arbetslösa → mindre konsumtion → högre vinster"
+      ],
+      "correct": 1,
+      "explanation": "Spiralen förstärker sig själv. I goda tider går den åt andra hållet."
+    },
+    {
+      "id": 37,
+      "question": "Hur påverkas hushållen vanligen av en lågkonjunktur?",
+      "options": [
+        "Fler får jobb och lönerna stiger snabbare än vanligt",
+        "Fler blir arbetslösa och hushållen har mindre att handla för",
+        "Alla får automatiskt lägre skatt och mer att handla för",
+        "Hushållen märker inget, eftersom bara företagen drabbas"
+      ],
+      "correct": 1,
+      "explanation": "Även de med jobb kan bli försiktiga och spara mer."
+    },
+    {
+      "id": 38,
+      "question": "Hur påverkas företagen vanligen av en högkonjunktur?",
+      "options": [
+        "De säljer mer, investerar och anställer, men kan få svårt att hitta personal",
+        "De säljer mindre, skjuter upp investeringar och säger upp personal, trots att det finns gott om sökande",
+        "De säljer mer men slutar investera och anställa, eftersom efterfrågan redan är så stor som den kan bli",
+        "De säljer lika mycket som förut men får gott om arbetskraft, eftersom många då söker jobb"
+      ],
+      "correct": 0,
+      "explanation": "Brist på arbetskraft är en risk i goda tider."
+    },
+    {
+      "id": 39,
+      "question": "Hur påverkas den offentliga sektorn av en högkonjunktur?",
+      "options": [
+        "Skatteintäkterna minskar och utgifterna för arbetslöshet ökar",
+        "Skatteintäkterna ökar och utgifterna för arbetslöshet ökar lika mycket",
+        "Skatteintäkterna minskar och utgifterna för arbetslöshet försvinner",
+        "Skatteintäkterna ökar och utgifterna för arbetslöshet minskar"
+      ],
+      "correct": 3,
+      "explanation": "Många arbetar, handlar och betalar skatt."
+    },
+    {
+      "id": 40,
+      "question": "Varför är en lågkonjunktur dubbelt besvärlig för den offentliga sektorn?",
+      "options": [
+        "Den får in mer skatt men får inte använda pengarna till stöd",
+        "Den måste både höja styrräntan och sänka priserna i butikerna",
+        "Den får in mindre skatt samtidigt som behovet av stöd ökar",
+        "Den får in lika mycket skatt men alla priser fördubblas för den"
+      ],
+      "correct": 2,
+      "explanation": "Inkomsterna går ner och utgifterna upp."
+    },
+    {
+      "id": 41,
+      "question": "Vad märker bankerna troligast av i en lågkonjunktur?",
+      "options": [
+        "Fler vill låna till stora investeringar och nästan alla betalar tillbaka i god tid",
+        "Bankerna får ta över skatteintäkterna och behöver därför inte låna ut några pengar",
+        "Fler kan få svårt att betala sina lån och färre vill låna till investeringar",
+        "Alla slutar spara på banken, eftersom lånen då blir helt förbjudna för företag"
+      ],
+      "correct": 2,
+      "explanation": "När hushåll och företag får det sämre ökar risken för långivaren. (Resonemang utifrån kretsloppet.)"
+    },
+    {
+      "id": 42,
+      "question": "Vad är finanspolitik?",
+      "options": [
+        "Riksbankens styrning av ekonomin genom styrränta och inflationsmål",
+        "Statens styrning av ekonomin genom skatter och offentliga utgifter",
+        "Bankernas styrning av vilka hushåll och företag som får lån",
+        "Företagens styrning av priser, löner och egna investeringar"
+      ],
+      "correct": 1,
+      "explanation": "Regeringen lägger förslag i statsbudgeten, som riksdagen beslutar om."
+    },
+    {
+      "id": 43,
+      "question": "Vad är penningpolitik?",
+      "options": [
+        "Riksbankens påverkan på ekonomin, främst genom styrräntan",
+        "Regeringens påverkan på ekonomin, främst genom skatter och bidrag",
+        "Riksdagens påverkan på ekonomin, främst genom statsbudgeten",
+        "Bankernas påverkan på ekonomin, främst genom vilka priser varor har"
+      ],
+      "correct": 0,
+      "explanation": "Målet är framför allt stabil inflation."
+    },
+    {
+      "id": 44,
+      "question": "Vilket inflationsmål har Riksbanken?",
+      "options": [
+        "0 procent per år",
+        "Omkring 10 procent per år",
+        "Lika högt som BNP-tillväxten",
+        "Omkring 2 procent per år"
+      ],
+      "correct": 3,
+      "explanation": "En stabil inflation gör att hushåll och företag vågar planera, investera och anställa."
+    },
+    {
+      "id": 45,
+      "question": "Det är lågkonjunktur. Vilken åtgärd i finanspolitiken stimulerar ekonomin?",
+      "options": [
+        "Höja skatter, minska bidrag och skjuta upp bygget av vägar",
+        "Höja styrräntan så att det blir dyrare för företag att låna",
+        "Sänka bidragen till kommunerna så att staten kan spara mer",
+        "Sänka skatter, öka bidrag och investera i vägar och järnvägar"
+      ],
+      "correct": 3,
+      "explanation": "Stimulera = ge ekonomin fart. Staten kan även låna pengar till det."
+    },
+    {
+      "id": 46,
+      "question": "Det är högkonjunktur med risk för överhettning. Hur kan regeringen strama åt?",
+      "options": [
+        "Sänka skatter och höja bidrag",
+        "Låna mer för att öka konsumtionen",
+        "Höja skatter eller minska utgifter",
+        "Sänka styrräntan"
+      ],
+      "correct": 2,
+      "explanation": "Åtstramning dämpar efterfrågan. Styrräntan är Riksbankens verktyg, inte regeringens."
+    },
+    {
+      "id": 47,
+      "question": "Inflationen är mycket hög. Vad gör Riksbanken troligast?",
+      "options": [
+        "Sänker styrräntan så att fler vill låna och konsumera",
+        "Höjer styrräntan för att dämpa konsumtion och investeringar",
+        "Sänker inkomstskatten så att hushållen får mer att handla för",
+        "Höjer barnbidraget så att familjerna klarar de nya priserna"
+      ],
+      "correct": 1,
+      "explanation": "Dyrare lån och mer lönsamt sparande minskar efterfrågan."
+    },
+    {
+      "id": 48,
+      "question": "Riksbanken sänker styrräntan. Vilken följd är troligast?",
+      "options": [
+        "Det blir billigare att låna, så konsumtion och investeringar ökar",
+        "Det blir dyrare att låna, så konsumtion och investeringar minskar",
+        "Sparande ger högre ränta, så hushållen sparar mer och handlar mindre",
+        "Skatten på företag sänks, så att de får råd att betala högre löner"
+      ],
+      "correct": 0,
+      "explanation": "Därför används räntesänkning för att stimulera ekonomin."
+    },
+    {
+      "id": 49,
+      "question": "Vem gör vad? Välj det påstående som stämmer.",
+      "options": [
+        "Regeringen sköter finanspolitiken och Riksbanken penningpolitiken",
+        "Riksbanken sköter finanspolitiken och regeringen penningpolitiken",
+        "Kommunerna bestämmer styrräntan",
+        "Bankerna beslutar om statsbudgeten"
+      ],
+      "correct": 0,
+      "explanation": "Minnesregel: penningpolitik handlar om pengarnas värde och räntan."
+    },
+    {
+      "id": 50,
+      "question": "Vad är ett möjligt problem med stora skattesänkningar?",
+      "options": [
+        "Hushållen får mindre disponibel inkomst och kan därför handla för mindre",
+        "Företagen får inte längre anställa fler eftersom efterfrågan blir lagstyrd",
+        "Riksbanken förlorar sin styrränta eftersom den betalas med skattepengar",
+        "Det kan bli mindre pengar till välfärden eller större statlig upplåning"
+      ],
+      "correct": 3,
+      "explanation": "Politiska beslut har ofta både vinster och kostnader, och partierna prioriterar olika."
+    },
+    {
+      "id": 51,
+      "question": "Vad styr priser och produktion i en marknadsekonomi?",
+      "options": [
+        "En central statlig plan",
+        "Riksdagens prislista",
+        "Utbud och efterfrågan",
+        "Kundernas skatt"
+      ],
+      "correct": 2,
+      "explanation": "Företag konkurrerar om kunderna."
+    },
+    {
+      "id": 52,
+      "question": "Vad kännetecknar en planekonomi?",
+      "options": [
+        "Företagen konkurrerar fritt och priserna ändras efter utbud och efterfrågan",
+        "Staten bestämmer vad som produceras och till vilket pris",
+        "Kunderna äger alla företag och röstar om priset på varje enskild vara",
+        "Staten äger inga företag utan nöjer sig med att ta in skatt av dem"
+      ],
+      "correct": 1,
+      "explanation": "En nackdel är risken för brist på vissa varor och överflöd av andra."
+    },
+    {
+      "id": 53,
+      "question": "Varför brukar Sverige kallas en blandekonomi?",
+      "options": [
+        "Halva landet använder kronor och halva använder euro som valuta",
+        "Marknaden finns, men staten reglerar den med lagar och omfördelar med skatter",
+        "Staten äger alla företag, men marknaden bestämmer alla priser och löner",
+        "Sverige både exporterar och importerar varor, alltså blandas ekonomierna"
+      ],
+      "correct": 1,
+      "explanation": "Privata företag finns sida vid sida med offentligt finansierad välfärd."
+    },
+    {
+      "id": 54,
+      "question": "Vad är BNP?",
+      "options": [
+        "Värdet av alla varor och tjänster som produceras i ett land under ett år",
+        "Värdet av alla skatter och avgifter som ett land tar in under ett år",
+        "Värdet av alla löner som betalas ut till hushållen i ett land under en månad",
+        "Värdet av alla varor och tjänster som ett land köper från utlandet under ett år"
+      ],
+      "correct": 0,
+      "explanation": "Ökar BNP talar man om ekonomisk tillväxt."
+    },
+    {
+      "id": 55,
+      "question": "Vilka tre områden bygger HDI på?",
+      "options": [
+        "Total produktion, inflation och arbetslöshet",
+        "Demokrati, miljöpåverkan och jämställdhet",
+        "Skattenivå, hushållens sparande och export",
+        "Förväntad livslängd, utbildning och inkomst"
+      ],
+      "correct": 3,
+      "explanation": "HDI visar mer om hur människor har det än vad BNP gör."
+    },
+    {
+      "id": 56,
+      "question": "Ett land har hög BNP. Vad kan du ändå inte veta utifrån det?",
+      "options": [
+        "Värdet av det som produceras under året",
+        "Om landets produktion är större än noll",
+        "Hur inkomsterna är fördelade mellan invånarna",
+        "Hur värdet kan jämföras med förra årets"
+      ],
+      "correct": 2,
+      "explanation": "BNP säger inte heller något om miljöpåverkan eller obetalt hemarbete."
+    },
+    {
+      "id": 57,
+      "question": "Vad menas med hållbar utveckling?",
+      "options": [
+        "Att ekonomin ska växa så snabbt som möjligt, även om naturresurserna tar slut",
+        "Att priser, löner och skatter ska hållas helt oförändrade i många år framåt",
+        "Att människor kan leva bra idag utan att förstöra möjligheterna för framtiden",
+        "Att varje land ska klara sig självt och sluta handla med andra länder"
+      ],
+      "correct": 2,
+      "explanation": "Den har tre delar: social, ekonomisk och miljömässig hållbarhet."
+    },
+    {
+      "id": 58,
+      "question": "Vilket exempel hör främst till social hållbarhet?",
+      "options": [
+        "Utsläppen av koldioxid från industrin och transporterna minskar kraftigt",
+        "Människor får sina behov av hälsa, trygghet och demokrati tillgodosedda",
+        "Råvaror från uttjänta produkter återvinns och används i ny produktion",
+        "Företagen använder sina maskiner effektivare och slösar mindre pengar"
+      ],
+      "correct": 1,
+      "explanation": "Social hållbarhet handlar om människors liv och rättigheter."
+    },
+    {
+      "id": 59,
+      "question": "Vad handlar ekonomisk hållbarhet om enligt materialet?",
+      "options": [
+        "Att inte slösa med ekonomiska resurser och att fördela dem rättvist",
+        "Att alla företag alltid ska gå med största möjliga vinst varje år",
+        "Att staten ska sluta ta in skatt så att pengarna stannar hos hushållen",
+        "Att utsläppen ska minska, oavsett vad det kostar och vem som betalar"
+      ],
+      "correct": 0,
+      "explanation": "Fördelningen är en omdiskuterad politisk fråga."
+    },
+    {
+      "id": 60,
+      "question": "Vad går cirkulär ekonomi ut på?",
+      "options": [
+        "Att pengarna ska byta ägare så ofta som möjligt för att öka tillväxten",
+        "Att gamla varor slängs snabbt så att fler nya kan produceras",
+        "Att staten bestämmer vad som produceras och vad det ska kosta",
+        "Att saker används länge, lagas, återanvänds och återvinns"
+      ],
+      "correct": 3,
+      "explanation": "Motsatsen är slit och släng."
+    },
+    {
+      "id": 61,
+      "question": "Vad innebär grön skatteväxling?",
+      "options": [
+        "Lägre skatt på miljöfarligt och högre skatt på arbete",
+        "Att alla skatter tas bort för företag",
+        "Att skatten bara betalas av jordbrukare",
+        "Högre skatt på miljöfarligt och lägre skatt på arbete"
+      ],
+      "correct": 3,
+      "explanation": "Det ska löna sig att välja det miljövänliga."
+    },
+    {
+      "id": 62,
+      "question": "Staten subventionerar solpaneler. Vad är syftet?",
+      "options": [
+        "Att göra solpaneler dyrare så att färre köper dem",
+        "Att höja styrräntan",
+        "Att göra det billigare att välja miljövänlig energi",
+        "Att minska företagens produktion av solpaneler"
+      ],
+      "correct": 2,
+      "explanation": "Subvention = ekonomiskt stöd. Det kan även öka efterfrågan och ge företag tillväxt."
+    },
+    {
+      "id": 63,
+      "question": "Staten inför hårdare miljökrav på företag. Vilken beskrivning visar flera sidor?",
+      "options": [
+        "Alla företag tjänar genast mer pengar, eftersom rena fabriker alltid är billigare att driva",
+        "Det kan kräva dyra investeringar men också ge nya produkter, jobb och mindre utsläpp",
+        "Hushållen påverkas aldrig, eftersom kraven bara gäller företag och inte dem som köper varorna",
+        "Det leder bara till uppsägningar och dyrare varor och kan inte ge någon nytta på längre sikt"
+      ],
+      "correct": 1,
+      "explanation": "Det kan till exempel bli dyrare varor på kort sikt men bättre miljö på lång sikt."
+    },
+    {
+      "id": 64,
+      "question": "Vad kan ett hushåll göra som bidrar till en cirkulär ekonomi?",
+      "options": [
+        "Laga kläder och köpa begagnat",
+        "Byta telefon varje år och slänga den gamla",
+        "Köpa engångsprodukter",
+        "Köpa nytt så fort något går sönder"
+      ],
+      "correct": 0,
+      "explanation": "Konsumenternas val påverkar vad företagen producerar."
+    },
+    {
+      "id": 65,
+      "question": "Varför räcker det inte att bara Sverige får en hållbar ekonomi?",
+      "options": [
+        "Miljöproblem är globala och kräver att länder samarbetar",
+        "Sverige handlar inte med andra länder och påverkas därför inte av dem",
+        "Utsläpp stannar inom landets gränser, så varje land drabbas bara av sina egna",
+        "Det är bara FN som får besluta om hur varje lands ekonomi ska skötas"
+      ],
+      "correct": 0,
+      "explanation": "Vid klimatmötet COP26 i Glasgow 2021 förhandlade nästan 200 länder."
+    },
+    {
+      "id": 66,
+      "question": "Varför har klyftan ökat mellan löntagare och dem som äger mycket kapital?",
+      "options": [
+        "Löner har beskattats allt lägre, vilket mest har gynnat dem som lever av kapital",
+        "Alla äger ungefär lika mycket aktier, men löntagarna har fått sämre ränta",
+        "Sveriges BNP har minskat, så att bara lönerna har kunnat fortsätta att öka",
+        "Kapital har gett god avkastning, beskattas lägre än arbete och ägs av få"
+      ],
+      "correct": 3,
+      "explanation": "Kapital är till exempel bostäder, aktier och fonder."
+    },
+    {
+      "id": 67,
+      "question": "Vad menas med en segregerad stad?",
+      "options": [
+        "En stad där alla grupper bor blandat och har ungefär samma inkomst och utbildning",
+        "En stad där de flesta företag har flyttat ut så att nästan alla måste pendla till jobbet",
+        "En stad där grupper lever åtskilda efter till exempel inkomst, utbildning eller bakgrund",
+        "En stad som sorterar och återvinner sitt avfall i olika delar för att bli mer hållbar"
+      ],
+      "correct": 2,
+      "explanation": "Stora klyftor kan minska förtroendet för samhället, alltså påverka den sociala hållbarheten."
+    },
+    {
+      "id": 68,
+      "question": "Varför är omställningen till en hållbar ekonomi svår för politiker?",
+      "options": [
+        "Staten saknar helt verktyg som skatter, subventioner och lagar för att påverka utsläppen",
+        "Åtgärderna kan krocka med andra mål och förändra vardagen för människor och företag",
+        "Klimatet påverkas inte av produktion och konsumtion, så besluten får ingen effekt alls",
+        "Riksbanken ensam bestämmer om miljöskatter, så politikerna kan bara ge råd om dem"
+      ],
+      "correct": 1,
+      "explanation": "Politiska mål är ofta högre levnadsstandard, hög sysselsättning och låg inflation. Klimatbeslut kan påverka dem."
+    }
+  ]
+}

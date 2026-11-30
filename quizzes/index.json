@@ -1,5 +1,13 @@
 [
   {
+    "id": "samhallsekonomi",
+    "title": "Samhällsekonomi åk 9",
+    "subject": "Samhällskunskap",
+    "description": "Ekonomiska kretsloppet, konjunkturer, politisk styrning och hållbar ekonomi",
+    "date": "2026-11-30",
+    "questionCount": 68
+  },
+  {
     "id": "organisk-kemi",
     "title": "Organisk kemi åk 8",
     "subject": "Kemi",
